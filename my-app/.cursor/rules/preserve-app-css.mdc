@@ -1,0 +1,22 @@
+---
+description: App.css 화면 구성 및 디자인 시스템 유지
+globs: "**/App.css", "**/*.tsx", "**/App.tsx"
+alwaysApply: false
+---
+
+# App.css 스타일 구성 유지
+
+이 프로젝트의 **src/App.css**에 정의된 화면 구성과 디자인 시스템을 유지하세요.
+
+## 유지할 항목
+
+- **CSS 변수** (`:root`): `--primary-dark`, `--secondary-dark`, `--bg-light`, `--text-dark`, `--accent-blue`, `--success-green`, `--warning-yellow`, `--danger-red`, `--sidebar-width` 등
+- **레이아웃**: `.app-container` (flex), `.sidebar` (250px), `.main-content`, `.header`, `.content-body`
+- **컴포넌트 스타일**: `.card`, `.stat-card`, `.styled-table`, `.filters-container`, `.status-badge`, `.progress-*`, `.milestone-steps` 등
+- **유틸리티**: `.text-right`, `.text-danger`, `.currency`, `.krw`, `.usd`
+
+## 수정 시 원칙
+
+- 새 스타일을 넣을 때 기존 변수(`var(--...)`)와 클래스 네이밍을 그대로 사용
+- 레이아웃 구조(사이드바 + 메인, 헤더 높이 등)를 바꾸지 않음
+- App.css 상단의 `[유지]` 주석을 삭제하거나 무시하지 않음
